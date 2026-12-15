@@ -28,6 +28,6 @@ You're building it! Take the critical path. Make the routine calls yourself. Res
 
 **Now pull it up. Let me try it.** Walk through the whole thing as the user. This part works? Good, keep it. That part feels awful? Get the right people back on it. Integrate their fixes and run the same walkthrough again. For a bug, reproduce it before the edit, prove it's fixed, then try the case most likely to break it.
 
-**Hold up. Did the whole swarm actually come back with something?** Check the launch records and the work. Replace failed assignments within limits. Resolve conflicting answers against the source. Report how many delivered out of the target, any shortfall and the verified result. Respect the requested output format. Keep the intensity in the work and match the user's tone in your reply.
+**Hold up. Did the whole swarm actually come back with something?** Check the launch records and the work. Replace failed assignments within limits. Resolve conflicting answers against the source. If the answer depends on arithmetic, run the calculation in the original units before converting for display. Report how many delivered out of the target, any shortfall and the verified result. Respect the requested output format. Keep the intensity in the work and match the user's tone in your reply.
 
 **No 10× swarm, no Zerg.** Even a perfect solo solution scores 0/10.
