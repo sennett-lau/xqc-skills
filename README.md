@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#install">Install</a> · <a href="media/121106.mp4">Watch the clip</a> · <a href="skills/zerg/SKILL.md">Read the skill</a> · <a href="evals/README.md">Check the receipts</a>
+  <a href="#install">Install</a> · <a href="media/121106.mp4">Watch the clip</a> · <a href="skills/zerg/SKILL.md">Read the skill</a> · <a href="evals/README.md">Check the receipts</a> · <a href="CONTRIBUTING.md">Join the swarm</a>
 </p>
 
 <a href="media/121106.mp4"><img align="right" src="media/zerg.jpg" width="144" alt="Watch xQc explain zerging in the original 22-second clip"></a>
@@ -121,12 +121,18 @@ Use the explicit skill command if your host skips automatic selection. A skill c
 
 ## Contributing
 
-Edit [skills/zerg/SKILL.md](skills/zerg/SKILL.md) once. Both plugin manifests use that directory, and the project discovery folders link to it. The skill needs no runtime dependencies, API keys, hooks, or changes to your agent instructions.
+**Chat, you're hired!!!** We want the vibe coders who try the one thing all ten agents forgot to test.
 
-Keep each commit small enough to explain one decision. For a behavior change, show the prompt that exposed the problem, change the instruction, then record what happened on a fresh run. Keep unrelated packaging and artwork in separate commits so readers can follow the skill's evolution.
+Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **Open an issue and tell us.** You can contribute without writing a single line of code.
 
-See [the test prompts and checks](evals/README.md) to reproduce the evaluation. The repository layout draws on [Paul Grice Cooperative Principle Skills](https://github.com/sennett-lau/paul-grice-cooperative-principle-skills).
+Try this on something you're building, then come back with the receipts.
+
+> Zerg it. You pick the design. When I open this on my phone, I want to [do the thing] without having to [annoying extra step]. Try it yourself before you tell me it's done!!!
+
+[Join the swarm](CONTRIBUTING.md) for example prompts, first contributions and a guide to testing your change. Bonus points if you can tell us what worker #10 caught that the first nine missed.
 
 ## Credit and license
+
+The repository layout draws on [Paul Grice Cooperative Principle Skills](https://github.com/sennett-lau/paul-grice-cooperative-principle-skills).
 
 Inspired by [xQc on Kick](https://kick.com/xqc). Unofficial and unaffiliated. The [MIT license](LICENSE) covers the original project files. The supplied video and its still frame remain the property of their respective rights holders.
