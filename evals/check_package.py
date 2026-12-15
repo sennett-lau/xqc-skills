@@ -50,8 +50,20 @@ class PackageTests(unittest.TestCase):
                     source = source["path"]
                 self.assertEqual((ROOT / source).resolve(), ROOT)
 
+    def test_issue_templates(self):
+        templates = list((ROOT / ".github/ISSUE_TEMPLATE").glob("*.md"))
+        self.assertTrue(templates)
+        for template in templates:
+            with self.subTest(template=template.name):
+                prefix, header, body = template.read_text().split("---", 2)
+                self.assertEqual(prefix, "")
+                meta = yaml.safe_load(header)
+                for key in ("name", "about"):
+                    self.assertTrue(meta[key].strip())
+                self.assertTrue(body.strip())
+
     def test_local_links(self):
-        for doc in (ROOT / "README.md", ROOT / "evals/README.md"):
+        for doc in (ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "evals/README.md"):
             for link in re.findall(r'(?:\]\(|(?:href|src)=")([^")]+)', doc.read_text()):
                 if link.startswith(("https://", "#")):
                     continue
