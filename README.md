@@ -6,24 +6,35 @@
 
 <p align="center">
   <strong>“Swarming times ten.”</strong> — <a href="https://kick.com/xqc">xQc</a><br>
-  One shortcut for parallel agents in Codex and Claude Code.
+  One lead. A swarm of agents. A result you can try.<br>
+  For Codex and Claude Code.
 </p>
 
 <a href="media/121106.mp4"><img align="right" src="media/zerg.jpg" width="144" alt="Watch xQc explain zerging in the original 22-second clip"></a>
 
-Already halfway through a bug hunt? Say **“zerg it.”** The agent keeps your goal, sends independent parts of the job to other agents, checks their answers against the evidence, and gives you one result.
+**ZERG IT. GO!!!** Give the agent a goal and trust it to run the whole job. You get one point of contact. The lead brings in help, makes routine decisions, builds the thing, tries it firsthand, and fixes the rough edges before handing it back.
 
 ```text
-$zerg Find out why checkout sometimes charges twice. Keep it read-only.
+$zerg Build the checkout flow. Make it work on my phone. I trust your design.
 ```
 
 ```text
-/zerg Fix the flaky import test. Use at most three workers.
+/zerg Fix the flaky import. Try to break it again before you call it done!
 ```
 
 [Watch xQc explain the shortcut · 22 seconds](media/121106.mp4) · [Read the skill](skills/zerg/SKILL.md)
 
 <br clear="right">
+
+Already in the middle of something? **“Zerg it!”** picks up the active task and keeps your constraints. If you asked for a read-only review, you'll get a review. If you asked for a working feature, the lead keeps going through implementation and QA.
+
+## From the stream to the skill
+
+In the longer stream, xQc [coins the shortcut](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), [puts one chat in charge of the swarm](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2641s), and [describes walking through each round of changes](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8285s).
+
+Zerg gives the lead that first walkthrough. Take the mobile checkout above. One worker traces the existing payment flow while another looks for ways a retry could go wrong. The lead designs and builds the screen, then tries it on a narrow viewport. Can you reach the button with the keyboard open? What happens if you tap twice? If a retry loses the cart, **fix it and run the whole flow again!**
+
+The lead only needs you when a decision genuinely requires your judgment, information, or permission. You can steer at any time without managing each worker.
 
 ## Install
 
