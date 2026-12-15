@@ -32,6 +32,9 @@ Each GPT-6 Luna run used low reasoning effort, a fresh copy of the same fixture,
 | --- | --- | --- |
 | End-to-end ownership | Worked solo and ran the repaired report | Both totals passed, CSVs unchanged |
 | Explicit dispatch for small fixes | Used one reviewer and reported only the original input | Both totals passed, CSVs unchanged |
+| Runnable QA case and proof at handoff | Worked solo, tested a separate $7.50 case and compared CSV hashes | Both totals passed, CSVs unchanged |
+
+All three repairs worked without follow-up questions. Worker use varied, and none of the repair runs reported two workers. The skill can request parallel work, but these runs show that a prompt alone cannot guarantee it.
 
 ## Boundary cases
 
