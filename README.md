@@ -67,9 +67,13 @@ The lead puts the fix together, runs the test and taps the button twice. **One o
 
 ## Install
 
-Try `$zerg` in Codex or `/zerg` in Claude Code after a direct install. Pick one method per host. **Copy the skill** for the shortest command, or use a plugin manager for a tracked installation. Run the commands from the root of this checkout.
+Pick one method per host. [Download the latest release](https://github.com/sennett-lau/xqc-zerg-skill/releases/latest) for the standalone skill, or [install the plugin](#install-as-a-plugin) directly from GitHub.
 
 ### Copy the skill
+
+Unzip the `zerg` release asset and put the entire `zerg/` folder in `~/.agents/skills/` for Codex or `~/.claude/skills/` for Claude Code. If you already have a skill named `zerg`, check it before copying.
+
+If you cloned this repository, you can run the commands below from its root instead.
 
 For [Codex](https://developers.openai.com/codex/skills/), run
 
@@ -85,7 +89,7 @@ mkdir -p ~/.claude/skills
 cp -R skills/zerg ~/.claude/skills/
 ```
 
-If you already have a skill named `zerg`, check it before copying. For one project, use its `.agents/skills/` or `.claude/skills/` directory instead. Start a fresh session and invoke **`$zerg`** in Codex or **`/zerg`** in Claude Code. Natural language selection depends on the host.
+For one project, use its `.agents/skills/` or `.claude/skills/` directory instead. Start a fresh session and invoke **`$zerg`** in Codex or **`/zerg`** in Claude Code. Natural language selection depends on the host.
 
 ### Install as a plugin
 
@@ -95,7 +99,7 @@ If you already have a skill named `zerg`, check it before copying. For one proje
 <summary>Codex</summary>
 
 ```sh
-codex plugin marketplace add "$PWD"
+codex plugin marketplace add sennett-lau/xqc-zerg-skill
 codex plugin add xqc@xqc-zerg-skill
 ```
 
@@ -107,7 +111,7 @@ Use `$xqc:zerg` from the skill picker. Codex can also show this qualified name w
 <summary>Claude Code</summary>
 
 ```sh
-claude plugin marketplace add "$PWD"
+claude plugin marketplace add sennett-lau/xqc-zerg-skill
 claude plugin install xqc@xqc-zerg-skill
 ```
 
@@ -125,7 +129,7 @@ Use the explicit skill command if your host skips automatic selection. A skill c
 
 **Chat, you're hired!!!** We want the vibe coders who try the one thing all ten agents forgot to test.
 
-Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **Open an issue and tell us.** You can contribute without writing a single line of code.
+Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **[Open an issue and tell us.](https://github.com/sennett-lau/xqc-zerg-skill/issues/new/choose)** You can contribute without writing a single line of code.
 
 Try this on something you're building, then come back with the receipts.
 
