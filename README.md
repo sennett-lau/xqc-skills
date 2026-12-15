@@ -97,9 +97,7 @@ Use `/xqc-zerg:zerg` in a new session.
 
 ## Make both words reliable in your project
 
-Hosts choose whether to load a skill from natural language. For a stronger signal, add this instruction to your project's `AGENTS.md` for Codex or `CLAUDE.md` for Claude Code after installation.
-
-> When the user directs you to **zerg** or **zerging**, including either word alone as a follow-up, load and follow the installed `zerg` skill before starting work. Match either word regardless of capitalization or punctuation. Skip questions about the word, quoted examples and game lore. If the skill is unavailable, disclose that. Never count solo work as a swarm.
+Hosts choose whether to load a skill from natural language. This checkout adds a direct routing instruction in [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md). For a stronger signal in another project, append that paragraph to its existing instruction file after installing the skill. Keep your other project instructions intact.
 
 Use the explicit skill command if your host skips automatic selection. A skill can direct a host to dispatch workers, but the host must provide the delegation tools. Check the actual launches and results.
 
