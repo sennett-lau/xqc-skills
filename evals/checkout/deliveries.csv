@@ -1,0 +1,8 @@
+delivery_id,event_id,order_id,kind,amount_cents
+1,E1,O1,capture,2500
+2,E2,O2,capture,1200
+3,E2,O2,capture,1200
+4,E3,O1,refund,400
+5,E4,O3,authorization,900
+6,E5,O4,capture,800
+7,E6,O1,refund,400

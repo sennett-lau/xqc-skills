@@ -1,0 +1,5 @@
+order_id,status,subtotal_cents
+O1,paid,2500
+O2,paid,1200
+O3,canceled,900
+O4,paid,800
