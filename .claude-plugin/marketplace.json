@@ -1,0 +1,12 @@
+{
+  "name": "xqc-zerg-skill",
+  "owner": { "name": "sennett-lau" },
+  "metadata": { "description": "An xQc-inspired parallel subagent skill for Claude Code." },
+  "plugins": [
+    {
+      "name": "xqc-zerg",
+      "source": "./",
+      "description": "Turn “zerg it” into parallel subagent work and one verified result."
+    }
+  ]
+}

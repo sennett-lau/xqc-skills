@@ -1,0 +1,7 @@
+{
+  "name": "xqc-zerg",
+  "version": "1.0.0",
+  "description": "Turn “zerg it” into parallel subagent work and one verified result.",
+  "author": { "name": "sennett-lau" },
+  "keywords": ["zerg", "xqc", "subagents", "parallel"]
+}
