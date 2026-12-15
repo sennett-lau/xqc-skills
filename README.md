@@ -6,35 +6,46 @@
 
 <p align="center">
   <strong>“Swarming times ten.”</strong> — <a href="https://kick.com/xqc">xQc</a><br>
-  One lead. A swarm of agents. A result you can try.<br>
+  10× the workers. One lead. One verified result.<br>
   For Codex and Claude Code.
 </p>
 
 <a href="media/121106.mp4"><img align="right" src="media/zerg.jpg" width="144" alt="Watch xQc explain zerging in the original 22-second clip"></a>
 
-**ZERG IT. GO!!!** Give the agent a goal and trust it to run the whole job. You get one point of contact. The lead brings in help, makes routine decisions, builds the thing, tries it firsthand, and fixes the rough edges before handing it back.
+**ZERG!!! SWARM TIMES TEN!!! GO!!!** Say **zerg** or **zerging** in a request, or send either word on its own to crank up the current task. No command prefix or punctuation required.
 
 ```text
-$zerg Build the checkout flow. Make it work on my phone. I trust your design.
+zerg the checkout flow. Make it work on my phone.
 ```
 
 ```text
-/zerg Fix the flaky import. Try to break it again before you call it done!
+Zerging!!! Find out why the import sometimes runs twice. Read-only.
 ```
 
 [Watch xQc explain the shortcut · 22 seconds](media/121106.mp4) · [Read the skill](skills/zerg/SKILL.md)
 
 <br clear="right">
 
-Already in the middle of something? **“Zerg it!”** picks up the active task and keeps your constraints. If you asked for a read-only review, you'll get a review. If you asked for a working feature, the lead keeps going through implementation and QA.
+## What counts as a 10× swarm?
+
+**Ten real subagents by default.** The lead dispatches the swarm first, works alongside it, checks what came back and reports how many workers delivered. Research, design, building and QA are jobs for the team. Doing all four alone still scores **0/10**.
+
+| Starting point | What the lead does |
+| --- | --- |
+| No previous swarm | Launch 10 workers with distinct jobs. |
+| Ordinary swarm of 2 already running | Keep those 2 and add 18 for a total of 20. |
+| Host allows 4 simultaneous workers | Launch 4 now and refill slots until 10 have delivered. |
+| User caps the whole run at 2 workers | Respect the cap and report **10× swarm incomplete · 2/10** if both deliver. |
+
+The lead counts useful results from distinct workers. A written list of ten roles earns zero. Repeating “zerg” on the same task keeps the original target. **More workers can use substantially more tokens.** Your scope, permissions and budget still apply.
 
 ## From the stream to the skill
 
 In the longer stream, xQc [coins the shortcut](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), [puts one chat in charge of the swarm](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2641s), and [describes walking through each round of changes](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8285s).
 
-Zerg gives the lead that first walkthrough. Take the mobile checkout above. One worker traces the existing payment flow while another looks for ways a retry could go wrong. The lead designs and builds the screen, then tries it on a narrow viewport. Can you reach the button with the keyboard open? What happens if you tap twice? If a retry loses the cart, **fix it and run the whole flow again!**
+For mobile checkout, give ten workers ten questions. Can users complete the flow with the keyboard open? What happens on a double tap? Does a retry preserve the cart? Can the price change mid-checkout? Does a timeout leave a pending order? Can a screen reader announce errors? Does back navigation lose data? Is the confirmation accurate? Can an expired session recover? Which regression tests would catch these failures?
 
-The lead only needs you when a decision genuinely requires your judgment, information, or permission. You can steer at any time without managing each worker.
+While they investigate, the lead builds the flow, integrates the answers, and tries it firsthand. If a retry loses the cart, **fix it and run the whole flow again!**
 
 ## Install
 
@@ -84,13 +95,13 @@ Use `/xqc-zerg:zerg` in a new session.
 
 </details>
 
-## What ten times the effort looks like
+## Make both words reliable in your project
 
-Suppose a report says **$57** and you think it's wrong. One worker can reconstruct the total from the raw events while another traces the report code. The lead runs the report and checks both explanations. In the [included example](evals/README.md), a duplicated $12 capture and two missed $4 refunds explain the entire gap. The correct answer is **$37**.
+Hosts choose whether to load a skill from natural language. For a stronger signal, add this instruction to your project's `AGENTS.md` for Codex or `CLAUDE.md` for Claude Code after installation.
 
-On a larger task, Zerg can split work across more components, hypotheses, and test cases. Each worker gets a distinct assignment. One writer owns each shared file. The lead reconciles disagreements and verifies the integrated result.
+> When the user directs you to **zerg** or **zerging**, including either word alone as a follow-up, load and follow the installed `zerg` skill before starting work. Match either word regardless of capitalization or punctuation. Skip questions about the word, quoted examples and game lore. If the skill is unavailable, disclose that. Never count solo work as a swarm.
 
-**Parallel agents can use more tokens.** Set a limit in the prompt, such as `two workers max` or `read-only, five minutes`. The 10× target applies to useful effort. The actual headcount depends on the task, your limits, and the host. If delegation is unavailable, the lead runs the checks itself and says so.
+Use the explicit skill command if your host skips automatic selection. A skill can direct a host to dispatch workers, but the host must provide the delegation tools. Check the actual launches and results.
 
 ## Contributing
 
