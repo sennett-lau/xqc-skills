@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "xqc-zerg",
+  "name": "xqc",
   "version": "0.1.0",
-  "description": "Say “zerg” or “zerging” for a 10× swarm of parallel agents. Ten workers by default, one lead to verify the result.",
+  "description": "Unofficial xQc-inspired plugin. Say “zerg” or “zerging” to launch a 10× swarm of parallel agents.",
   "author": { "name": "sennett-lau" }
 }

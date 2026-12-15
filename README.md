@@ -89,15 +89,17 @@ If you already have a skill named `zerg`, check it before copying. For one proje
 
 ### Install as a plugin
 
+`xqc` is the unofficial plugin, `xqc-zerg-skill` is the marketplace, and `zerg` is the skill. That's why you install `xqc@xqc-zerg-skill` and call `$xqc:zerg` in Codex or `/xqc:zerg` in Claude Code.
+
 <details>
 <summary>Codex</summary>
 
 ```sh
 codex plugin marketplace add "$PWD"
-codex plugin add xqc-zerg@xqc-zerg-skill
+codex plugin add xqc@xqc-zerg-skill
 ```
 
-Use `$xqc-zerg:zerg` from the skill picker. Codex can also show this qualified name when working inside this plugin's own checkout.
+Use `$xqc:zerg` from the skill picker. Codex can also show this qualified name when working inside this plugin's own checkout.
 
 </details>
 
@@ -106,10 +108,10 @@ Use `$xqc-zerg:zerg` from the skill picker. Codex can also show this qualified n
 
 ```sh
 claude plugin marketplace add "$PWD"
-claude plugin install xqc-zerg@xqc-zerg-skill
+claude plugin install xqc@xqc-zerg-skill
 ```
 
-Use `/xqc-zerg:zerg` in a new session.
+Use `/xqc:zerg` in a new session.
 
 </details>
 

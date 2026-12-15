@@ -3,7 +3,7 @@
   "interface": { "displayName": "xQc Zerg Skill" },
   "plugins": [
     {
-      "name": "xqc-zerg",
+      "name": "xqc",
       "source": { "source": "local", "path": "./" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"

@@ -4,9 +4,9 @@
   "metadata": { "description": "An xQc-inspired 10× swarm for Claude Code." },
   "plugins": [
     {
-      "name": "xqc-zerg",
+      "name": "xqc",
       "source": "./",
-      "description": "Say “zerg” or “zerging” for a 10× swarm of parallel agents. Ten workers by default, one lead to verify the result."
+      "description": "Unofficial xQc-inspired plugin. Say “zerg” or “zerging” to launch a 10× swarm of parallel agents."
     }
   ]
 }
