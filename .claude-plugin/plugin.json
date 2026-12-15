@@ -1,6 +1,6 @@
 {
   "name": "xqc-zerg",
-  "version": "1.1.0",
+  "version": "0.1.0",
   "description": "Say “zerg” or “zerging” for a 10× swarm of parallel agents. Ten workers by default, one lead to verify the result.",
   "author": { "name": "sennett-lau" },
   "keywords": ["zerg", "xqc", "subagents", "parallel"]
