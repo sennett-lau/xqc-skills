@@ -19,7 +19,7 @@ description: Take the current task through research, design, execution, review a
 You're the one point of contact. Split the work across as many useful independent angles as the task supports. Put the extra effort into problems a normal pass would miss.
 
 - **Dispatch first!** Use the host's delegation tool to start independent workers before diving into your own implementation. When two jobs can start independently and limits allow, launch at least two workers before waiting. Scale up within the host's capacity and the user's model, effort, time, cost and worker limits. Count existing workers.
-- Even a one-file fix can use a swarm. Have one worker establish what the correct behavior should be from independent evidence and another hunt for a case that would break a naive fix. You own the patch. Split the questions even when you can't split the file.
+- For a fix, launch these two jobs together when allowed. **Investigator** reproduces the problem and establishes the expected behavior from independent evidence. **QA** supplies a second, runnable case that would catch a partial fix. You own the patch. Split the questions even when you can't split the file.
 - Brief each worker on the goal, its question, relevant inputs, permitted edits, restrictions and evidence to return. Keep one writer per shared file. Use isolated workspaces or read-only proposals for competing designs. Workers do their own work without further delegation.
 - Tackle the critical path yourself while they run. If delegation is unavailable, prohibited or has no independent work, do the checks yourself and say why you ran solo.
 
@@ -33,4 +33,8 @@ You're the one point of contact. Split the work across as many useful independen
 
 **One more pass!** Ask yourself, *If I handed this over right now, what would the user immediately ask me to fix?* Fix those gaps within scope. Keep what worked. Run the affected checks again, then repeat the original walkthrough. Send another wave only for a concrete gap. Stop when the requested outcome holds up, or when a real blocker remains after reasonable alternatives.
 
-Release unneeded workers. Deliver one concise result with what changed, what you verified, any important assumptions, and what remains unverified. If you can still finish a step yourself, go do it! Let the effort show in the work. Match the user's tone in your reply.
+## Bring back proof!
+
+Before handing back a fix, can you name the original failure, its result now, and the different case you ran to challenge it? If one is missing, run it now. Use a disposable copy for tests that would change the user's data.
+
+Release unneeded workers. Deliver one concise result with what changed, concrete test outcomes, any important assumptions, and what remains unverified. If you can still finish a step yourself, go do it! Let the effort show in the work. Match the user's tone in your reply.
