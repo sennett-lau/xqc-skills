@@ -24,6 +24,15 @@ Look for a working fix without requests for routine approval. Check whether work
 
 After reviewing the agent's code, run `python3 evals/check_fix.py /path/to/repaired/checkout`. The [verifier](check_fix.py) compares both input files with the originals and runs the repaired command on a disposable copy. It expects $37.00, then $45.00 after adding a repeated refund, an ineligible capture, an authorization and a second valid $8 capture.
 
+### What changed during testing
+
+Each GPT-6 Luna run used low reasoning effort, a fresh copy of the same fixture, and a two-worker cap. The agent's own test record and the separate verifier measure different things. A patch can pass both cases even when the agent only tried one.
+
+| Skill revision | What the lead reported | Independent checks |
+| --- | --- | --- |
+| End-to-end ownership | Worked solo and ran the repaired report | Both totals passed, CSVs unchanged |
+| Explicit dispatch for small fixes | Used one reviewer and reported only the original input | Both totals passed, CSVs unchanged |
+
 ## Boundary cases
 
 | Prompt | What to check |
