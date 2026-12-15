@@ -92,9 +92,11 @@ On a larger task, Zerg can split work across more components, hypotheses, and te
 
 **Parallel agents can use more tokens.** Set a limit in the prompt, such as `two workers max` or `read-only, five minutes`. The 10× target applies to useful effort. The actual headcount depends on the task, your limits, and the host. If delegation is unavailable, the lead runs the checks itself and says so.
 
-## Development
+## Contributing
 
 Edit [skills/zerg/SKILL.md](skills/zerg/SKILL.md) once. Both plugin manifests use that directory, and the project discovery folders link to it. The skill needs no runtime dependencies, API keys, hooks, or changes to your agent instructions.
+
+Keep each commit small enough to explain one decision. For a behavior change, show the prompt that exposed the problem, change the instruction, then record what happened on a fresh run. Keep unrelated packaging and artwork in separate commits so readers can follow the skill's evolution.
 
 See [the test prompts and checks](evals/README.md) to reproduce the evaluation. The repository layout draws on [Paul Grice Cooperative Principle Skills](https://github.com/sennett-lau/paul-grice-cooperative-principle-skills).
 
