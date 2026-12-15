@@ -30,6 +30,12 @@ A link to a public xQc stream with a timestamp works too. Tell us what he asked 
 
 Keep commits small enough to explain one decision each. For behavior changes, try the same prompt in a fresh session before and after the change. Include the target, actual worker count, and what worked when you tried the result. It's fine to mark a run untested or use a smaller cap to test shortfalls. Nobody needs to burn a pile of tokens to fix a typo.
 
+## Where does Zerg live?
+
+The `xqc` plugin currently ships one skill, [Zerg](skills/zerg/SKILL.md). Both hosts read the same `skills/zerg/` folder. The links in `.agents/skills/` and `.claude/skills/` also make it available inside this checkout.
+
+Keep Zerg changes in that folder. If you spot a different xQc workflow worth turning into a skill, open a prompt idea with a clip or an example first. If it belongs here, it can live alongside Zerg in `skills/<name>/` and share the `xqc` prefix. The package checks discover each folder automatically.
+
 For package changes, run the following from the repository root with Python 3 and PyYAML installed.
 
 ```sh
