@@ -5,30 +5,40 @@
 <h1 align="center">Zerg</h1>
 
 <p align="center">
-  <strong>“Swarming times ten.”</strong> — <a href="https://kick.com/xqc">xQc</a><br>
-  10× the workers. One lead. One verified result.<br>
-  For Codex and Claude Code.
+  <strong>Excuse me? You sent ONE agent?</strong><br>
+  A 10× swarm for Codex and Claude Code, inspired by <a href="https://kick.com/xqc">xQc</a>.
+</p>
+
+<p align="center">
+  <a href="#install">Install</a> · <a href="media/121106.mp4">Watch the clip</a> · <a href="skills/zerg/SKILL.md">Read the skill</a> · <a href="evals/README.md">Check the receipts</a>
 </p>
 
 <a href="media/121106.mp4"><img align="right" src="media/zerg.jpg" width="144" alt="Watch xQc explain zerging in the original 22-second clip"></a>
 
-**ZERG!!! SWARM TIMES TEN!!! GO!!!** Say **zerg** or **zerging** in a request, or send either word on its own to crank up the current task. No command prefix or punctuation required.
+> “These people are living in the past. I am making something new.”
+>
+> — [xQc, seconds before inventing a new way to spend tokens](media/121106.mp4)
 
-```text
-zerg the checkout flow. Make it work on my phone.
-```
+Okay, so you asked your agent to swarm it. It made a list of ten jobs. Then it sat there and did all ten by itself.
 
-```text
-Zerging!!! Find out why the import sometimes runs twice. Read-only.
-```
+**Brother. That's a to-do list.**
 
-[Watch xQc explain the shortcut · 22 seconds](media/121106.mp4) · [Read the skill](skills/zerg/SKILL.md)
+Tell it to **ZERG IT!!!** Ten actual workers by default, all going at once when the host allows it. You talk to one lead. The lead deals with the other nine. Wait. Ten. **The lead doesn't count.**
 
 <br clear="right">
 
-## What counts as a 10× swarm?
+```text
+You     The checkout button charged me twice.
+Agent   I'll take a look.
+You     zerging
+Agent   10 workers launched. I'm reproducing it now.
+```
 
-**Ten real subagents by default.** The lead dispatches the swarm first, works alongside it, checks what came back and reports how many workers delivered. Research, design, building and QA are jobs for the team. Doing all four alone still scores **0/10**.
+Either **zerg** or **zerging** works as a request or a follow-up. The three exclamation marks are for you. The ten agents are for the bug.
+
+## Okay, show me the math
+
+Multiply the ordinary worker count by ten. Count a worker when it brings back useful work. A solo agent that researched, designed, built and tested everything gets an A for effort and a **0/10** for swarming.
 
 | Starting point | What the lead does |
 | --- | --- |
@@ -37,19 +47,27 @@ Zerging!!! Find out why the import sometimes runs twice. Read-only.
 | Host allows 4 simultaneous workers | Launch 4 now and refill slots until 10 have delivered. |
 | User caps the whole run at 2 workers | Respect the cap and report **10× swarm incomplete · 2/10** if both deliver. |
 
-The lead counts useful results from distinct workers. A written list of ten roles earns zero. Repeating “zerg” on the same task keeps the original target. **More workers can use substantially more tokens.** Your scope, permissions and budget still apply.
+**Can I zerg the zerg?** Typing it again keeps the same target. Your keyboard is safe. Your token budget deserves a heads-up, though. Ten workers can use substantially more tokens. Your limits and permissions still apply.
 
-## From the stream to the skill
+## Chat, what are they even doing?
 
-In the longer stream, xQc [coins the shortcut](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), [puts one chat in charge of the swarm](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2641s), and [describes walking through each round of changes](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8285s).
+In the longer stream, xQc [coins the shortcut](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), [puts one chat in charge](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2641s), [splits the work into departments](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=4748s), and [walks through what changed](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8285s).
 
-For mobile checkout, give ten workers ten questions. Can users complete the flow with the keyboard open? What happens on a double tap? Does a retry preserve the cart? Can the price change mid-checkout? Does a timeout leave a pending order? Can a screen reader announce errors? Does back navigation lose data? Is the confirmation accurate? Can an expired session recover? Which regression tests would catch these failures?
+For that checkout bug, here's how ten people can have ten different jobs.
 
-While they investigate, the lead builds the flow, integrates the answers, and tries it firsthand. If a retry loses the cart, **fix it and run the whole flow again!**
+| Worker | Assignment | Worker | Assignment |
+| --- | --- | --- | --- |
+| 01 | Reproduce the double tap | 06 | Check what happens on refresh |
+| 02 | Trace the two requests | 07 | Look for duplicate webhook deliveries |
+| 03 | Check the button's loading state | 08 | Verify how orders appear on receipts |
+| 04 | Simulate a slow connection | 09 | Write a failing regression test |
+| 05 | Inspect retry keys | 10 | Try to break the proposed fix |
+
+The lead puts the fix together, runs the test and taps the button twice. **One order?** Good. Now try it on hotel Wi-Fi.
 
 ## Install
 
-Pick one method per host. **Copy the skill** for the shortest command, or use a plugin manager for a tracked installation. Run the commands from the root of this checkout.
+Try `$zerg` in Codex or `/zerg` in Claude Code after a direct install. Pick one method per host. **Copy the skill** for the shortest command, or use a plugin manager for a tracked installation. Run the commands from the root of this checkout.
 
 ### Copy the skill
 
