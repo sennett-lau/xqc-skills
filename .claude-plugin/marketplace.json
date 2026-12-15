@@ -1,12 +1,12 @@
 {
   "name": "xqc-zerg-skill",
   "owner": { "name": "sennett-lau" },
-  "metadata": { "description": "An xQc-inspired parallel subagent skill for Claude Code." },
+  "metadata": { "description": "An xQc-inspired 10× swarm for Claude Code." },
   "plugins": [
     {
       "name": "xqc-zerg",
       "source": "./",
-      "description": "Say “zerg it” to put one lead and a swarm of agents on the whole job, from research through testing and refinement."
+      "description": "Say “zerg” or “zerging” for a 10× swarm of parallel agents. Ten workers by default, one lead to verify the result."
     }
   ]
 }

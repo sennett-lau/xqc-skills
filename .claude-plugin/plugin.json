@@ -1,7 +1,7 @@
 {
   "name": "xqc-zerg",
-  "version": "1.0.0",
-  "description": "Say “zerg it” to put one lead and a swarm of agents on the whole job, from research through testing and refinement.",
+  "version": "1.1.0",
+  "description": "Say “zerg” or “zerging” for a 10× swarm of parallel agents. Ten workers by default, one lead to verify the result.",
   "author": { "name": "sennett-lau" },
   "keywords": ["zerg", "xqc", "subagents", "parallel"]
 }
