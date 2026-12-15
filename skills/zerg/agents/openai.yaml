@@ -1,4 +1,4 @@
 interface:
   display_name: "Zerg"
-  short_description: "Swarm a task with parallel agents and verify the result"
-  default_prompt: "Use $zerg to split the current task across parallel agents, reconcile their work, and verify the result."
+  short_description: "Lead a swarm from the first idea to a tested result"
+  default_prompt: "Use $zerg to own this task end to end. Send the swarm, do the work, test it yourself, and refine it until it holds up!"

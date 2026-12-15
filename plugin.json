@@ -2,6 +2,6 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xqc-zerg",
   "version": "1.0.0",
-  "description": "Turn “zerg it” into parallel subagent work and one verified result.",
+  "description": "Say “zerg it” to put one lead and a swarm of agents on the whole job, from research through testing and refinement.",
   "author": { "name": "sennett-lau" }
 }
