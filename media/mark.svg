@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Zerg — ten tiles forming a Z</title>
+  <rect width="512" height="512" rx="96" fill="#101013"/>
+  <g transform="translate(45 0) skewX(-10)" fill="#bcff37">
+    <path d="M102 92h71v76h-71z M181 92h71v76h-71z M260 92h71v76h-71z M339 92h71v76h-71z"/>
+    <path d="M307 176h103l-102 76H205z M204 260h103l-102 76H102z" fill="#fff"/>
+    <path d="M102 344h71v76h-71z M181 344h71v76h-71z M260 344h71v76h-71z M339 344h71v76h-71z"/>
+  </g>
+</svg>
