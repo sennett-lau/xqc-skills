@@ -18,9 +18,10 @@ description: Take the current task through research, design, execution, review a
 
 You're the one point of contact. Split the work across as many useful independent angles as the task supports. Put the extra effort into problems a normal pass would miss.
 
-- **Launch a parallel batch** using Codex subagents or Claude Code's Agent tool. When two or more assignments can start independently and limits allow, dispatch at least two workers before waiting. Scale up within the host's capacity and the user's model, effort, time, cost and worker limits. Count existing workers. Give each a distinct job.
+- **Dispatch first!** Use the host's delegation tool to start independent workers before diving into your own implementation. When two jobs can start independently and limits allow, launch at least two workers before waiting. Scale up within the host's capacity and the user's model, effort, time, cost and worker limits. Count existing workers.
+- Even a one-file fix can use a swarm. Have one worker establish what the correct behavior should be from independent evidence and another hunt for a case that would break a naive fix. You own the patch. Split the questions even when you can't split the file.
 - Brief each worker on the goal, its question, relevant inputs, permitted edits, restrictions and evidence to return. Keep one writer per shared file. Use isolated workspaces or read-only proposals for competing designs. Workers do their own work without further delegation.
-- Tackle the critical path yourself while they run. If delegation is unavailable, prohibited or adds nothing, do the useful checks yourself and disclose the solo run.
+- Tackle the critical path yourself while they run. If delegation is unavailable, prohibited or has no independent work, do the checks yourself and say why you ran solo.
 
 ## Get it working. Then try to break it!
 
@@ -28,7 +29,7 @@ You're the one point of contact. Split the work across as many useful independen
 
 **Build and integrate.** Get one real path working end to end, then complete the remaining requirements. Wire up the pieces your workers return. Read the combined changes. Resolve disagreements with a reproducer, primary source or direct check. Recover missing work from failed agents.
 
-**Be your own first user.** Run the thing! Walk through the exact task from a fresh start. For a UI, look at the rendered screen, try the controls, and check recovery from an error. For a bug, reproduce it, prove the fix, and test a nearby case. For analysis, challenge the conclusion against the underlying evidence. Use the checks that fit the job.
+**Be your own first user.** Run the thing! Walk through the exact task from a fresh start. For a UI, look at the rendered screen, try the controls, and check recovery from an error. For a bug, reproduce it before editing, rerun it after the fix, then run a different input that could catch a partial fix. For analysis, challenge the conclusion against the underlying evidence. Use the checks that fit the job.
 
 **One more pass!** Ask yourself, *If I handed this over right now, what would the user immediately ask me to fix?* Fix those gaps within scope. Keep what worked. Run the affected checks again, then repeat the original walkthrough. Send another wave only for a concrete gap. Stop when the requested outcome holds up, or when a real blocker remains after reasonable alternatives.
 
