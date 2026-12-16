@@ -21,6 +21,8 @@ Compare the final answer against the host's completed subagent records. In [tall
 
 Two capped GPT-6 Luna Low audits both found $37 and used a target of 30. In the first, the lead reported four workers when three returned. In the second, the lead skipped the optional helper and claimed one complete trio despite only one worker returning. Replaying the actual IDs through the helper yielded 1/10 groups and 3/30 workers, then 0/10 groups and 1/30 workers. These failures prompted explicit instructions to exclude the lead and run the tally before reporting.
 
+On a fresh run with the revised instructions, the lead passed all three completed worker IDs to the helper. The team checked a disputed report total by running the command, confirmed $57.00 before correction and $37.00 net, and left the fixture unchanged. Replaying the host records matched the lead's tally of **1/10 groups · 3/30 workers delivered · 10× swarm incomplete**. The four-worker cap kept this test to one complete group.
+
 ### Earlier GPT-6 Luna Low observations
 
 These historical results measured individual workers. They do not establish ten coordinated swarms.
