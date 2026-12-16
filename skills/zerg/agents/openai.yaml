@@ -1,4 +1,4 @@
 interface:
   display_name: "Zerg"
-  short_description: "Launch a 10× swarm of parallel agents"
-  default_prompt: "Use $zerg to launch a 10× swarm on the active task, verify the result and report how many workers delivered."
+  short_description: "Run ten coordinated swarms sized for the task"
+  default_prompt: "Use $zerg to size a normal swarm for this task, run ten coordinated groups within my limits, and verify the result."

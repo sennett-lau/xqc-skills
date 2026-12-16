@@ -14,3 +14,4 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install PyYAML==6.0.3
       - run: python evals/check_package.py
+      - run: python evals/test_tally.py
