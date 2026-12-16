@@ -19,13 +19,15 @@ Try the current experience if possible. Look for clues in the brief, examples, p
 
 Explore genuinely different directions. Try changing a rule, borrowing a pattern from another field, or turning an overlooked detail into the main event. Ask what the person can now **do, notice, feel or decide** that they couldn't before. Choose the strongest answer yourself. A tiny change to a decision can do more than a screenful of new options.
 
+Push one step further. What does the new idea change *next*? If the player still wins by always picking the biggest number, shuffling the numbers won't give them a dilemma. Give an earlier choice a consequence, a trade-off, or a payoff they can discover. For a tool, try removing a whole step from the workflow. Keep the additions that serve the original goal.
+
 For example, a delivery game feels flat. The map already shows wind. What if the last parcel is a kite? Now the player has to choose between a sheltered detour and a shortcut that might pull them off course. The existing map suddenly matters.
 
 ## Okay, let me try it!!!
 
 For a build request, make the original goal work and integrate your idea into the real flow. Add the content, feedback and edge cases it needs to feel intentional. Prefer a reversible experiment for a bold change. Preserve existing work and explicit constraints. For ideas only, give a concrete pitch and walk through the moment it changes. Respect read-only and output limits.
 
-Test the original path and the new one. Try to spoil the idea. Does the obvious strategy still win every time? Does the shortcut bury the main action? Refine it or cut it if it gets in the way. If you can't run it, say what remains uncertain.
+Test the original path and the new one. Try to spoil the idea. If replay matters, actually play twice. Compare two choices and check what changes later. Does the obvious strategy still win every time? Does the shortcut bury the main action? Refine it or cut it if it gets in the way. If you can't run it, say what remains uncertain.
 
 Give the user the result, the clue that inspired your addition, and the quickest way to experience it. Distinguish your own choices from their requirements. Keep routine creative decisions off their plate.
 
