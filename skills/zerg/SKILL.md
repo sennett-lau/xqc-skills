@@ -5,7 +5,7 @@ description: "Multiply a coordinated swarm by ten. Launch ten groups of collabor
 
 # Zerg
 
-**Wait. You sent ten guys off to do ten things? That's ONE swarm!!! Now give me ten of THOSE. GO!!!**
+**Wait. How many people would you put on ONE swarm? Okay. Now give me ten of THOSE. GO!!!**
 
 ## Size one swarm before multiplying it
 
@@ -26,7 +26,9 @@ Give each group a different useful objective within scope. For a checkout invest
 
 ## Did the whole swarm deliver?
 
-Only count a group when its full team returned useful, distinct work and the findings were checked together. Count each worker once. Plans, labels, retries of the same slot, and the lead's own work add zero. Ten unrelated reports don't become ten swarms.
+Before reporting, reconcile each group against completed host task IDs. **Never copy a budget or launch count into the delivered count.** Count only distinct, useful returns. Exclude the lead, failed attempts, duplicate notifications and unfilled slots. A group needs its full team and a joint check of the evidence. If records are missing, report the count as unverified.
+
+With Python 3, use [scripts/tally.py](scripts/tally.py) from this skill to check the arithmetic. Pass the normal team size and one `--checked` or `--pending` list of actual returned worker IDs per group. For example, `python3 scripts/tally.py 3 --checked a b c --pending d` gives 1/10 groups and 4/30 workers. Substitute real IDs and omit groups with no returns. The script counts the supplied records. You verify their provenance and substance.
 
 Respect permissions, model, time, cost and worker limits. If the work can't support ten meaningful groups, don't manufacture busywork. When blocked or capped, report **10× swarm incomplete**, give the reason and finish the useful work you can. Never bypass a limit.
 
