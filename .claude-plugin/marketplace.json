@@ -1,5 +1,5 @@
 {
-  "name": "xqc-zerg-skill",
+  "name": "xqc-skills",
   "owner": { "name": "sennett-lau" },
   "metadata": { "description": "Unofficial xQc-inspired skills for Claude Code." },
   "plugins": [

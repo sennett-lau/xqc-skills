@@ -98,7 +98,7 @@ The lead puts the fix together, runs the test and taps the button twice. **One o
 
 ## Install
 
-This checkout contains both skills. The [v0.1.0 download](https://github.com/sennett-lau/xqc-zerg-skill/releases/tag/v0.1.0) contains Zerg only. Pick one installation method per host.
+This checkout contains both skills. The [v0.1.0 download](https://github.com/sennett-lau/xqc-skills/releases/tag/v0.1.0) contains Zerg only. Pick one installation method per host.
 
 ### Copy the skills
 
@@ -122,14 +122,14 @@ For one project, use its `.agents/skills/` or `.claude/skills/` directory instea
 
 ### Install as a plugin
 
-The plugin is `xqc`. Its marketplace still uses the original name, `xqc-zerg-skill`. Run the commands below from the root of this checkout for both skills. For a published version, replace `"$PWD"` with `sennett-lau/xqc-zerg-skill`.
+The plugin is `xqc` and the marketplace is `xqc-skills`. The commands below install from GitHub. To try an unmerged branch, run them from the root of that checkout with `"$PWD"` in place of `sennett-lau/xqc-skills`.
 
 <details>
 <summary>Codex</summary>
 
 ```sh
-codex plugin marketplace add "$PWD"
-codex plugin add xqc@xqc-zerg-skill
+codex plugin marketplace add sennett-lau/xqc-skills
+codex plugin add xqc@xqc-skills
 ```
 
 Use `$xqc:hallucinate` or `$xqc:zerg` from the skill picker.
@@ -140,8 +140,8 @@ Use `$xqc:hallucinate` or `$xqc:zerg` from the skill picker.
 <summary>Claude Code</summary>
 
 ```sh
-claude plugin marketplace add "$PWD"
-claude plugin install xqc@xqc-zerg-skill
+claude plugin marketplace add sennett-lau/xqc-skills
+claude plugin install xqc@xqc-skills
 ```
 
 Use `/xqc:hallucinate` or `/xqc:zerg` in a new session.
@@ -158,7 +158,7 @@ Use the explicit skill command if your host skips automatic selection. Zerg requ
 
 **Chat, you're hired!!!** We want the vibe coders who try the one thing all ten agents forgot to test.
 
-Did the agent come up with something you wish you’d thought of? Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **[Open an issue and tell us.](https://github.com/sennett-lau/xqc-zerg-skill/issues/new/choose)** You can contribute without writing a single line of code.
+Did the agent come up with something you wish you’d thought of? Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **[Open an issue and tell us.](https://github.com/sennett-lau/xqc-skills/issues/new/choose)** You can contribute without writing a single line of code.
 
 Try this on something you're building, then come back with the receipts.
 

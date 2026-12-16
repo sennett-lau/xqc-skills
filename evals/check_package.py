@@ -47,7 +47,7 @@ class PackageTests(unittest.TestCase):
         for directory in (".agents/plugins", ".claude-plugin"):
             with self.subTest(directory=directory):
                 catalog = load_json(directory + "/marketplace.json")
-                self.assertEqual(catalog["name"], "xqc-zerg-skill")
+                self.assertEqual(catalog["name"], "xqc-skills")
                 plugin, = catalog["plugins"]
                 self.assertEqual(plugin["name"], portable["name"])
                 source = plugin["source"]
