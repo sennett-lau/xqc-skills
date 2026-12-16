@@ -23,7 +23,7 @@ Okay, so you asked your agent to swarm it. It made a list of ten jobs. Then it s
 
 **Brother. That's a to-do list.**
 
-Tell it to **ZERG IT!!!** Ten actual workers by default, all going at once when the host allows it. You talk to one lead. The lead deals with the other nine. Wait. Ten. **The lead doesn't count.**
+Tell it to **ZERG IT!!!** If your usual swarm is three agents working together, give me ten teams of three. That's thirty workers. And yes, I'm about to ask what they actually did for each other.
 
 <br clear="right">
 
@@ -31,31 +31,36 @@ Tell it to **ZERG IT!!!** Ten actual workers by default, all going at once when 
 You     The checkout button charged me twice.
 Agent   I'll take a look.
 You     zerging
-Agent   10 workers launched. I'm reproducing it now.
+Agent   A normal team reproduces, traces and tests. Ten teams × 3 = 30.
+        The first team is checking double taps while another traces retries.
 ```
 
-Either **zerg** or **zerging** works as a request or a follow-up. The three exclamation marks are for you. The ten agents are for the bug.
+Either **zerg** or **zerging** works as a request or a follow-up. The exclamation marks are for you. The multiplication is for the agent.
 
 ## Okay, show me the math
 
-Multiply the ordinary worker count by ten. Count a worker when it brings back useful work. A solo agent that researched, designed, built and tested everything gets an A for effort and a **0/10** for swarming.
+Start with **one normal swarm for this task**. Use the team you specified, an existing swarm, or the complementary jobs the task needs. Give ten groups separate objectives. Each group shares evidence and checks its result. The lead combines them and verifies the whole thing.
 
-| Starting point | What the lead does |
+| Starting point | What counts |
 | --- | --- |
-| No previous swarm | Launch 10 workers with distinct jobs. |
-| Ordinary swarm of 2 already running | Keep those 2 and add 18 for a total of 20. |
-| Host allows 4 simultaneous workers | Launch 4 now and refill slots until 10 have delivered. |
-| User caps the whole run at 2 workers | Respect the cap and report **10× swarm incomplete · 2/10** if both deliver. |
+| Review with an investigator and a challenger | 10 pairs, 20 distinct workers |
+| Three-person swarm already running | Keep that team and add nine more, 30 workers total |
+| Four concurrent slots, 30 workers needed | Refill slots as workers finish. The target stays 30. |
+| Ten workers total allowed, three per group | At most 3/10 complete groups and 10/30 workers. Report the shortfall. |
 
-**Can I zerg the zerg?** Typing it again keeps the same target. Your keyboard is safe. Your token budget deserves a heads-up, though. Ten workers can use substantially more tokens. Your limits and permissions still apply.
+**Ten solo agents walked into a chat. How many swarms came out?** Zero if nobody checked anyone else's work. Ten lists and a summary don't qualify.
+
+There is no shared `/swarm` command required. [Codex subagents](https://developers.openai.com/codex/subagents/) can pass findings through the lead. [Claude Code teams](https://code.claude.com/docs/en/agent-teams) can coordinate directly when enabled. Ordinary Claude Code subagents can also work through the lead. If a project already defines a Swarm workflow, use it to size and organize one team.
+
+**Can I zerg the zerg?** Repeating the trigger keeps the original target. This can consume a lot of tokens. Set a total worker budget if you need one. The lead must respect that budget and disclose any shortfall.
 
 ## Chat, what are they even doing?
 
 In the longer stream, xQc [coins the shortcut](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), [puts one chat in charge](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2641s), [splits the work into departments](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=4748s), and [walks through what changed](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8285s).
 
-For that checkout bug, here's how ten people can have ten different jobs.
+For that checkout bug, each group gets a different question. In each trio, one worker reproduces the behavior, one traces the cause, and one challenges the explanation with a test. If a trace rules out a double tap, the lead sends the timing evidence to the retry group.
 
-| Worker | Assignment | Worker | Assignment |
+| Group | Assignment | Group | Assignment |
 | --- | --- | --- | --- |
 | 01 | Reproduce the double tap | 06 | Check what happens on refresh |
 | 02 | Trace the two requests | 07 | Look for duplicate webhook deliveries |
@@ -135,7 +140,7 @@ Try this on something you're building, then come back with the receipts.
 
 > Zerg it. You pick the design. When I open this on my phone, I want to [do the thing] without having to [annoying extra step]. Try it yourself before you tell me it's done!!!
 
-[Join the swarm](CONTRIBUTING.md) for example prompts, first contributions and a guide to testing your change. Bonus points if you can tell us what worker #10 caught that the first nine missed.
+[Join the swarm](CONTRIBUTING.md) for example prompts, first contributions and a guide to testing your change. Bonus points if you can tell us which finding changed another group’s mind.
 
 ## Credit and license
 
