@@ -1,4 +1,4 @@
 interface:
   display_name: "Hallucinate"
   short_description: "Turn a loose brief into an original, tested idea"
-  default_prompt: "Use $hallucinate to find what this project is missing, invent a surprising direction, build it and try it yourself."
+  default_prompt: "Use $hallucinate on this. What would you add if it were yours? Build it, try it and tell me the first thing I should try."
