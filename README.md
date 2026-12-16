@@ -59,7 +59,7 @@ Okay, so you asked your agent to swarm it. It made a list of ten jobs. Then it s
 
 **Brother. That's a to-do list.**
 
-At [0:09 in the clip](media/121106.mp4#t=9), xQc says **“swarming times ten.”** Then he spells it out. **“When I say zerg it, you 10x the efforts.”**
+At [0:08 in the clip](media/121106.mp4#t=8), xQc calls it **“swarming times ten.”** A few seconds later he drives it home with **“When I say zerg it, you 10x the efforts.”**
 
 Here's how this skill counts it. If three agents normally work together, that's **one** swarm. **ZERG IT!!!** Ten teams of three. Thirty workers. The coordinator doesn't count.
 
@@ -95,7 +95,7 @@ There is no shared `/swarm` command required. [Codex subagents](https://develope
 
 ## Chat, what are they even doing?
 
-Watch xQc [invent the word](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), then [spot just three agents working](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2353s). Later he wants to [see each department at work](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=5723s). That's why Zerg checks actual worker returns and asks what changed hands.
+Watch xQc [define zerging for his agent](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), then [spot just three agents working](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2353s). Later he wants to [see each department at work](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=5723s). That's why Zerg checks actual worker returns and asks what changed hands.
 
 For that checkout bug, each group gets a different question. In each trio, one worker reproduces the behavior, one traces the cause, and one challenges the explanation with a test. If a trace rules out a double tap, the lead sends the timing evidence to the retry group.
 
@@ -111,7 +111,7 @@ The lead puts the fix together, runs the test and taps the button twice. **One o
 
 ## Install
 
-This checkout contains both skills. The [v0.1.0 download](https://github.com/sennett-lau/xqc-skills/releases/tag/v0.1.0) contains Zerg only. Pick one installation method per host.
+This checkout contains both skills. The [v0.1.0 download](https://github.com/sennett-lau/xqc-skills/releases/tag/v0.1.0) contains the original Zerg only. Use this checkout or the plugin for Hallucinate and the ten-team version of Zerg. Pick one installation method per host.
 
 ### Copy the skills
 
