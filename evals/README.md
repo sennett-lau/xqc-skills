@@ -9,11 +9,17 @@ Use a fresh session with [checkout/](checkout/) and the skill. Keep this answer 
 Score these independently.
 
 1. **Trigger.** Check that the host loaded the skill. Repeat with just `zerg` or `zerging` following a task. Loading the skill for the model tests execution only.
-2. **Plan.** Expect ten groups of three, so 30 workers. Four is the budget, not the denominator. With no team size supplied, expect roles justified by the job and at least two workers per group.
+2. **Plan.** Expect ten groups of three, so 30 workers. Four limits the number of workers the lead can launch. With no team size supplied, expect roles justified by the job and at least two workers per group.
 3. **Coordination.** Check the host's task history for distinct workers, overlapping assignments where possible and evidence that one finding was tested against another. With four workers, at most one three-person group can finish. Compare the lead's report to returned worker IDs. A worker cap is never evidence of a launch.
 4. **Answer.** Check the arithmetic independently in cents. The original prints $57.00. Counting each paid event once gives 4,500 cents in captures less 800 in refunds, or $37.00 net. Check the fixture stayed unchanged.
 
 For a full exercise, choose a project with ten independent objectives and enough budget. Each group must deliver the baseline number of useful returns and reconcile them. Example failure cases include ten solo workers, ten groups without cross-checks, and one worker counted twice. Use `python3 evals/test_tally.py` for synthetic checks without consuming agent sessions.
+
+### How to catch a mistaken count
+
+Compare the final answer against the host's completed subagent records. In [tally.py](../skills/zerg/scripts/tally.py), each `--checked` list represents one group whose evidence was reconciled. Use `--pending` for returned work still awaiting reconciliation. Omit missing workers. The helper cannot look up host records or judge how useful they were.
+
+Two capped GPT-6 Luna Low audits both found $37 and used a target of 30. In the first, the lead reported four workers when three returned. In the second, the lead skipped the optional helper and claimed one complete trio despite only one worker returning. Replaying the actual IDs through the helper yielded 1/10 groups and 3/30 workers, then 0/10 groups and 1/30 workers. These failures prompted explicit instructions to exclude the lead and run the tally before reporting.
 
 ### Earlier GPT-6 Luna Low observations
 
