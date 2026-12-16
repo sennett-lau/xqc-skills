@@ -2,16 +2,47 @@
   <img src=".claude-plugin/icon.png" width="88" alt="Ten tiles forming a Z">
 </p>
 
-<h1 align="center">Zerg</h1>
+<h1 align="center">xQc Skills</h1>
 
 <p align="center">
-  <strong>Excuse me? You sent ONE agent?</strong><br>
-  A 10× swarm for Codex and Claude Code, inspired by <a href="https://kick.com/xqc">xQc</a>.
+  <strong>Okay, chat. Who gave the agent creative control?</strong><br>
+  Two unofficial skills for Codex and Claude Code, inspired by <a href="https://kick.com/xqc">xQc</a>.
 </p>
 
 <p align="center">
-  <a href="#install">Install</a> · <a href="media/121106.mp4">Watch the clip</a> · <a href="skills/zerg/SKILL.md">Read the skill</a> · <a href="evals/README.md">Check the receipts</a> · <a href="CONTRIBUTING.md">Join the swarm</a>
+  <a href="#install">Install</a> · <a href="#hallucinate">Hallucinate</a> · <a href="#zerg">Zerg</a> · <a href="evals/README.md">Check the receipts</a> · <a href="CONTRIBUTING.md">Join in</a>
 </p>
+
+| Tell your agent | What you're handing over |
+| --- | --- |
+| **Hallucinate it.** | Creative direction. Find a possibility I missed and make it work. |
+| **Zerg it.** | Coordination. Put 10× the workers on the job and verify their work. |
+| **Hallucinate it and zerg it.** | Give the swarm room to experiment. Bring back one coherent result. |
+
+## Hallucinate
+
+**I gave you a whole game and you changed the font???**
+
+> “Do a bunch of stuff that I didn't ask for. I want you to hallucinate.”
+>
+> — [xQc, after a playtest at 7:36:25](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=27385s)
+
+He wanted the agent to invent mechanics and events. A few minutes later he was [working out how to score by stealing the moon](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=27726s). That's the kind of surprise we're after.
+
+```text
+You     My fishing game works. Nobody stays for a second cast.
+You     Hallucinate it. Keep the one-button controls.
+```
+
+Maybe the fish you release comes back with something it found on the bottom. Now you've got a reason to let your best catch go. And suddenly the second cast matters.
+
+[Hallucinate](skills/hallucinate/SKILL.md) looks for clues in the project, picks a direction, builds it and tries it. Use it outside games too. A playlist editor might let you audition the transition between two songs by dragging one over the other. Ask for **ideas only** to get a pitch without edits.
+
+The creative license covers new ideas. Facts, sources, test results and claims about what you wanted still need evidence. Hallucinate runs independently. Add **zerg** when you also want the 10× swarm.
+
+## Zerg
+
+**Excuse me? You sent ONE agent?** [Read the skill](skills/zerg/SKILL.md)
 
 <a href="media/121106.mp4"><img align="right" src="media/zerg.jpg" width="144" alt="Watch xQc explain zerging in the original 22-second clip"></a>
 
@@ -67,43 +98,41 @@ The lead puts the fix together, runs the test and taps the button twice. **One o
 
 ## Install
 
-Pick one method per host. [Download the latest release](https://github.com/sennett-lau/xqc-zerg-skill/releases/latest) for the standalone skill, or [install the plugin](#install-as-a-plugin) directly from GitHub.
+This checkout contains both skills. The [v0.1.0 download](https://github.com/sennett-lau/xqc-zerg-skill/releases/tag/v0.1.0) contains Zerg only. Pick one installation method per host.
 
-### Copy the skill
+### Copy the skills
 
-Unzip the `zerg` release asset and put the entire `zerg/` folder in `~/.agents/skills/` for Codex or `~/.claude/skills/` for Claude Code. If you already have a skill named `zerg`, check it before copying.
-
-If you cloned this repository, you can run the commands below from its root instead.
+Run the commands from the root of this checkout. You can leave out either skill. Check for existing folders with the same names before copying.
 
 For [Codex](https://developers.openai.com/codex/skills/), run
 
 ```sh
 mkdir -p ~/.agents/skills
-cp -R skills/zerg ~/.agents/skills/
+cp -R skills/zerg skills/hallucinate ~/.agents/skills/
 ```
 
 For [Claude Code](https://code.claude.com/docs/en/skills), run
 
 ```sh
 mkdir -p ~/.claude/skills
-cp -R skills/zerg ~/.claude/skills/
+cp -R skills/zerg skills/hallucinate ~/.claude/skills/
 ```
 
-For one project, use its `.agents/skills/` or `.claude/skills/` directory instead. Start a fresh session and invoke **`$zerg`** in Codex or **`/zerg`** in Claude Code. Natural language selection depends on the host.
+For one project, use its `.agents/skills/` or `.claude/skills/` directory instead. In a fresh session, use `$hallucinate` or `$zerg` in Codex and `/hallucinate` or `/zerg` in Claude Code. Natural language selection depends on the host.
 
 ### Install as a plugin
 
-`xqc` is the unofficial plugin, `xqc-zerg-skill` is the marketplace, and `zerg` is the skill. That's why you install `xqc@xqc-zerg-skill` and call `$xqc:zerg` in Codex or `/xqc:zerg` in Claude Code.
+The plugin is `xqc`. Its marketplace still uses the original name, `xqc-zerg-skill`. Run the commands below from the root of this checkout for both skills. For a published version, replace `"$PWD"` with `sennett-lau/xqc-zerg-skill`.
 
 <details>
 <summary>Codex</summary>
 
 ```sh
-codex plugin marketplace add sennett-lau/xqc-zerg-skill
+codex plugin marketplace add "$PWD"
 codex plugin add xqc@xqc-zerg-skill
 ```
 
-Use `$xqc:zerg` from the skill picker. Codex can also show this qualified name when working inside this plugin's own checkout.
+Use `$xqc:hallucinate` or `$xqc:zerg` from the skill picker.
 
 </details>
 
@@ -111,25 +140,25 @@ Use `$xqc:zerg` from the skill picker. Codex can also show this qualified name w
 <summary>Claude Code</summary>
 
 ```sh
-claude plugin marketplace add sennett-lau/xqc-zerg-skill
+claude plugin marketplace add "$PWD"
 claude plugin install xqc@xqc-zerg-skill
 ```
 
-Use `/xqc:zerg` in a new session.
+Use `/xqc:hallucinate` or `/xqc:zerg` in a new session.
 
 </details>
 
-## Make both words reliable in your project
+## Using plain language
 
-Hosts choose whether to load a skill from natural language. This checkout adds a direct routing instruction in [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md). For a stronger signal in another project, append that paragraph to its existing instruction file after installing the skill. Keep your other project instructions intact.
+Hosts choose whether to load a skill from natural language. This checkout adds a direct routing instruction in [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md). For a stronger signal in another project, append the relevant instructions to its existing instruction file after installing the skill. Keep your other project instructions intact.
 
-Use the explicit skill command if your host skips automatic selection. A skill can direct a host to dispatch workers, but the host must provide the delegation tools. Check the actual launches and results.
+Use the explicit skill command if your host skips automatic selection. Zerg requires a host that supports delegation.
 
 ## Contributing
 
 **Chat, you're hired!!!** We want the vibe coders who try the one thing all ten agents forgot to test.
 
-Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **[Open an issue and tell us.](https://github.com/sennett-lau/xqc-zerg-skill/issues/new/choose)** You can contribute without writing a single line of code.
+Did the agent come up with something you wish you’d thought of? Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **[Open an issue and tell us.](https://github.com/sennett-lau/xqc-zerg-skill/issues/new/choose)** You can contribute without writing a single line of code.
 
 Try this on something you're building, then come back with the receipts.
 
