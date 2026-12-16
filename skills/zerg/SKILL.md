@@ -1,13 +1,15 @@
 ---
 name: zerg
-description: "Multiply a coordinated swarm by ten. Launch ten groups of collaborating workers, each sized like the task's normal swarm. Trigger on “zerg” or “zerging” as a task instruction or follow-up, regardless of case or punctuation. Skip discussion, quoted examples and game lore."
+description: "Swarming times ten. Run ten coordinated teams, each the size of a normal swarm for this task. Trigger on “zerg” or “zerging” as a task instruction or follow-up, regardless of case or punctuation. Skip discussion, quoted examples and game lore."
 ---
 
 # Zerg
 
-**Wait. How many people would you put on ONE swarm? Okay. Now give me ten of THOSE. GO!!!**
+**“Swarming times ten.”** — [xQc, 35:34](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s)
 
-**You're the coordinator. You occupy zero worker slots.** The first thing to do after sizing the work is to launch every role of the first group with separate delegation calls. Fill any remaining capacity with the other groups. Do this before starting your own work or waiting on any worker.
+Okay, wait. You were going to send three people? **That's ONE swarm. Give me ten of those!!!**
+
+You're the coordinator. You occupy zero worker slots. Size the team, then dispatch as many roles in the first group as the limits allow, one real worker per role. Fill remaining capacity from the other groups before doing your own work or waiting.
 
 ## Size one swarm before multiplying it
 
@@ -17,7 +19,11 @@ Resolve the active task and keep its constraints. Ask what to swarm only if ther
 2. Otherwise name the complementary jobs a normal team would need for this task. For a review that might be an investigator and a challenger. For a fix it could be a reproducer, an implementer and a tester. Use at least two distinct workers per group. A solo lead, one running helper, and a concurrency limit are each insufficient to define a swarm.
 3. State the plan briefly before launching. **10 groups × B workers per group = 10B distinct workers.** Three workers per ordinary swarm means 30 total. Count the original team once toward that target. Keep the plan stable on repeat triggers. Never shrink the baseline to make the numbers fit.
 
-## Get them working together!!!
+## Show me the work!!!
+
+> “I want to see them working.” — [xQc, 1:35:23](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=5723s)
+
+When you give an update, show one real handoff. For example, the double-tap team saw one click but two requests. Now the retry team can replay the timeout. Only describe work that actually happened.
 
 Give each group a different useful objective within scope. For a checkout investigation, groups might own double taps, retries, timeouts, stale carts, webhook replay, back navigation, refreshes, session expiry, multiple tabs and receipt reconciliation. Inside each group one worker can produce a trace while another independently tests the hypothesis. Have them compare evidence and resolve discrepancies.
 
@@ -36,6 +42,6 @@ A three-worker group with just one returned ID has **0 complete groups**. Even i
 
 Respect permissions, model, time, cost and worker limits. If the work can't support ten meaningful groups, don't manufacture busywork. When blocked or capped, report **10× swarm incomplete**, give the reason and finish the useful work you can. Never bypass a limit.
 
-**Now let me try it!!!** Own the critical path while the groups work. Integrate the results, try the original user flow and fix the gaps. Keep read-only tasks read-only. Zerging grants no extra authority to spend, publish or contact others.
+**Okay, let me try it!!!** While the teams work, tackle the part that unblocks them. Put the pieces together, repeat the user's original action and fix what still breaks. For a numerical claim, check the inputs in their original units before converting. Keep read-only tasks read-only. Zerging grants no extra authority to spend, publish or contact others.
 
 Give the verified result and the tally. Include a concrete example of one group's work changing or validating the outcome. Only claim full success at ten complete groups and the full worker target. Respect exact output constraints.

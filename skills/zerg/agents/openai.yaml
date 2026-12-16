@@ -1,4 +1,4 @@
 interface:
   display_name: "Zerg"
   short_description: "Run ten coordinated swarms sized for the task"
-  default_prompt: "Use $zerg to size a normal swarm for this task, run ten coordinated groups within my limits, and verify the result."
+  default_prompt: "Use $zerg on this. Take the team you’d normally send and give me ten of those within my limits. Show me what they checked together."

@@ -5,7 +5,11 @@
 <h1 align="center">xQc Skills</h1>
 
 <p align="center">
-  <strong>Okay, chat. Who gave the agent creative control?</strong><br>
+  <strong>“Just full send, swarm, hallucinate, and have some fun for once.”</strong><br>
+  <a href="https://www.youtube.com/watch?v=9Ua34HrWjXc&amp;t=27416s">xQc, 7:36:56</a>
+</p>
+
+<p align="center">
   Two unofficial skills for Codex and Claude Code, inspired by <a href="https://kick.com/xqc">xQc</a>.
 </p>
 
@@ -16,25 +20,26 @@
 | Tell your agent | What you're handing over |
 | --- | --- |
 | **Hallucinate it.** | Creative direction. Find a possibility I missed and make it work. |
-| **Zerg it.** | Coordination. Put 10× the workers on the job and verify their work. |
+| **Zerg it.** | Coordination. Send ten teams the size of your usual swarm. Check what they did together. |
 | **Hallucinate it and zerg it.** | Give the swarm room to experiment. Bring back one coherent result. |
 
 ## Hallucinate
 
-**I gave you a whole game and you changed the font???**
+On stream, xQc [asks the agent to make up new mechanics](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=27385s). Three minutes later he [wants a playable build](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=27569s). By [7:42:06](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=27726s) he's worked out how to steal the moon and shoot it from downtown for extra points.
 
-> “Do a bunch of stuff that I didn't ask for. I want you to hallucinate.”
->
-> — [xQc, after a playtest at 7:36:25](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=27385s)
+**Excuse me. We can shoot a THREE with the MOON???**
 
-He wanted the agent to invent mechanics and events. A few minutes later he was [working out how to score by stealing the moon](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=27726s). That's the kind of surprise we're after.
+Here's our version with a fishing rod. The sample chats below are made up. The linked quotes are xQc's.
 
 ```text
 You     My fishing game works. Nobody stays for a second cast.
 You     Hallucinate it. Keep the one-button controls.
+Agent   Hold the button to let your first fish go. Cast again.
+You     Wait. Is that MY fish?
+Agent   Yeah. What's it got in its mouth?
 ```
 
-Maybe the fish you release comes back with something it found on the bottom. Now you've got a reason to let your best catch go. And suddenly the second cast matters.
+That rusty key on the lake bed was background art. Now you've got a reason to throw back the biggest catch of your life. And a reason to find the lock.
 
 [Hallucinate](skills/hallucinate/SKILL.md) looks for clues in the project, picks a direction, builds it and tries it. Use it outside games too. A playlist editor might let you audition the transition between two songs by dragging one over the other. Ask for **ideas only** to get a pitch without edits.
 
@@ -54,7 +59,9 @@ Okay, so you asked your agent to swarm it. It made a list of ten jobs. Then it s
 
 **Brother. That's a to-do list.**
 
-Tell it to **ZERG IT!!!** If your usual swarm is three agents working together, give me ten teams of three. That's thirty workers. And yes, I'm about to ask what they actually did for each other.
+At [0:08 in the clip](media/121106.mp4#t=8), xQc calls it **“swarming times ten.”** A few seconds later he drives it home with **“When I say zerg it, you 10x the efforts.”**
+
+Here's how this skill counts it. If three agents normally work together, that's **one** swarm. **ZERG IT!!!** Ten teams of three. Thirty workers. The coordinator doesn't count.
 
 <br clear="right">
 
@@ -63,7 +70,8 @@ You     The checkout button charged me twice.
 Agent   I'll take a look.
 You     zerging
 Agent   A normal team reproduces, traces and tests. Ten teams × 3 = 30.
-        The first team is checking double taps while another traces retries.
+        The first team caught two requests from ONE tap.
+        The retry team replayed the timeout. Same order, second charge.
 ```
 
 Either **zerg** or **zerging** works as a request or a follow-up. The exclamation marks are for you. The multiplication is for the agent.
@@ -87,7 +95,7 @@ There is no shared `/swarm` command required. [Codex subagents](https://develope
 
 ## Chat, what are they even doing?
 
-In the longer stream, xQc [coins the shortcut](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), [puts one chat in charge](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2641s), [splits the work into departments](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=4748s), and [walks through what changed](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=8285s).
+Watch xQc [define zerging for his agent](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2134s), then [spot just three agents working](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2353s). Later he wants to [see each department at work](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=5723s). That's why Zerg checks actual worker returns and asks what changed hands.
 
 For that checkout bug, each group gets a different question. In each trio, one worker reproduces the behavior, one traces the cause, and one challenges the explanation with a test. If a trace rules out a double tap, the lead sends the timing evidence to the retry group.
 
@@ -103,7 +111,7 @@ The lead puts the fix together, runs the test and taps the button twice. **One o
 
 ## Install
 
-This checkout contains both skills. The [v0.1.0 download](https://github.com/sennett-lau/xqc-skills/releases/tag/v0.1.0) contains Zerg only. Pick one installation method per host.
+This checkout contains both skills. The [v0.1.0 download](https://github.com/sennett-lau/xqc-skills/releases/tag/v0.1.0) contains the original Zerg only. Use this checkout or the plugin for Hallucinate and the ten-team version of Zerg. Pick one installation method per host.
 
 ### Copy the skills
 
@@ -161,9 +169,9 @@ Use the explicit skill command if your host skips automatic selection. Zerg requ
 
 ## Contributing
 
-**Chat, you're hired!!!** We want the vibe coders who try the one thing all ten agents forgot to test.
+**Chat, you're hired!!!** We want the vibe coders who try the one thing every team forgot to test.
 
-Did the agent come up with something you wish you’d thought of? Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten agents spend five minutes redesigning a button that still doesn't click? **[Open an issue and tell us.](https://github.com/sennett-lau/xqc-skills/issues/new/choose)** You can contribute without writing a single line of code.
+Did the agent come up with something you wish you’d thought of? Got a voice prompt that made the whole swarm lock in? Found a clip where xQc got a better result by changing three words? Did ten teams spend five minutes redesigning a button that still doesn't click? **[Open an issue and tell us.](https://github.com/sennett-lau/xqc-skills/issues/new/choose)** You can contribute without writing a single line of code.
 
 Try this on something you're building, then come back with the receipts.
 
