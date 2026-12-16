@@ -1,33 +1,35 @@
 ---
 name: zerg
-description: "Launch a 10× swarm of real parallel subagents. Trigger on either word “zerg” or “zerging” in a task request, case-insensitive, including either word alone as a follow-up. No command prefix needed. Also use for explicit 10x swarming. Skip discussion, quoted examples, and game lore."
+description: "Multiply a coordinated swarm by ten. Launch ten groups of collaborating workers, each sized like the task's normal swarm. Trigger on “zerg” or “zerging” as a task instruction or follow-up, regardless of case or punctuation. Skip discussion, quoted examples and game lore."
 ---
 
 # Zerg
 
-**Okay, okay. When I say ZERG, what are we doing? Swarming. Times. TEN!!!**
+**Wait. You sent ten guys off to do ten things? That's ONE swarm!!! Now give me ten of THOSE. GO!!!**
 
-You were gonna put one guy on it? Get ten on it. You had two going already? Get me twenty. And I want them working on it **at the same time**. You’ve got the whole team. I trust you. **ZERG IT!!! GO!!!**
+## Size one swarm before multiplying it
 
-## You're running the whole thing
+Resolve the active task and keep its constraints. Ask what to swarm only if there's no clear target.
 
-1. Resolve the target from the request or active task. “Zerg” and “zerging” mean the same thing. Keep the scope and permissions intact. If there's no identifiable task, ask what to swarm.
-2. Set the target to **10 × the ordinary worker count**. Default to one baseline worker, so launch **10 distinct subagents**. If an ordinary swarm of three was specified or already underway, bring it to 30 total. Count existing relevant workers once. Repeating the trigger continues the same swarm without multiplying it again.
-3. **Call the host's delegation tool now!** Dispatch the full batch before waiting or implementing. If only concurrency is limited, keep every available slot busy and refill as workers finish until the target is reached. The lead, role names, tool calls, retries of the same assignment and solo checks never count as workers.
-4. Give each worker a distinct question or deliverable, relevant inputs, constraints, write boundaries and evidence to return. No recursive spawning. Use one writer per shared file. Even a small patch can support parallel investigation and independent tests.
+1. Use the user's stated normal swarm size or the team already working on this task. If a project has a Swarm skill or workflow, inspect its actual plan when available. Don't assume a command named `swarm` exists.
+2. Otherwise name the complementary jobs a normal team would need for this task. For a review that might be an investigator and a challenger. For a fix it could be a reproducer, an implementer and a tester. Use at least two distinct workers per group. A solo lead, one running helper, and a concurrency limit are each insufficient to define a swarm.
+3. State the plan briefly before launching. **10 groups × B workers per group = 10B distinct workers.** Three workers per ordinary swarm means 30 total. Count the original team once toward that target. Keep the plan stable on repeat triggers. Never shrink the baseline to make the numbers fit.
 
-**Wait, wait. One file? You can still swarm that!** Get one worker to reproduce it. Another figures out what should happen. Put three on the root cause, other callers and compatibility, one each. Put four on boundaries, bad input, retries and a regression test. That's nine. Give the tenth the proposed fix and tell them to break it. If the fix isn't ready, have them challenge the assumptions first. Adapt those jobs to the actual task.
+## Get them working together!!!
 
-## Protect the user's limits
+Give each group a different useful objective within scope. For a checkout investigation, groups might own double taps, retries, timeouts, stale carts, webhook replay, back navigation, refreshes, session expiry, multiple tabs and receipt reconciliation. Inside each group one worker can produce a trace while another independently tests the hypothesis. Have them compare evidence and resolve discrepancies.
 
-Respect total worker caps, time, cost, model and tool constraints. Use the permitted capacity. If the host blocks delegation, the budget is smaller than the target, or there is too little distinct work, say **“10× swarm incomplete”** with the actual count, target and reason. Continue useful authorized work. Never relabel a smaller run as Zerg or bypass limits.
+- Dispatch real workers with the host's tools. On Codex, coordinate subagents through the lead. On Claude Code, use agent teams if enabled and appropriate, or relay results between subagents. No settings changes or recursive spawning required.
+- Start as many independent jobs in parallel as allowed. Under a concurrency cap, prioritize complementary workers in the same group and refill slots as they finish. A total worker cap applies across the entire run, including replacements.
+- Brief workers on their group, distinct job, evidence to return, and limits. Give shared files a single writer. Keep competing changes isolated or read-only. Track the actual worker IDs and outcomes privately.
+- Make each handoff real. Send findings to the worker checking them or relay evidence through the lead. Resolve conflicting conclusions with a direct check. Feed the group's verified result into the shared solution.
 
-## Okay, they're working. What are YOU doing?
+## Did the whole swarm deliver?
 
-You're building it! Take the critical path. Make the routine calls yourself. Research what you need, pick a design and get a working version going while the swarm attacks the other problems. For a read-only task, own the investigation and leave the files alone. Ask only for an essential input, decision or permission. Zerging grants no extra permission to spend, publish or contact others.
+Only count a group when its full team returned useful, distinct work and the findings were checked together. Count each worker once. Plans, labels, retries of the same slot, and the lead's own work add zero. Ten unrelated reports don't become ten swarms.
 
-**Now pull it up. Let me try it.** Walk through the whole thing as the user. This part works? Good, keep it. That part feels awful? Get the right people back on it. Integrate their fixes and run the same walkthrough again. For a bug, reproduce it before the edit, prove it's fixed, then try the case most likely to break it.
+Respect permissions, model, time, cost and worker limits. If the work can't support ten meaningful groups, don't manufacture busywork. When blocked or capped, report **10× swarm incomplete**, give the reason and finish the useful work you can. Never bypass a limit.
 
-**Hold up. Did the whole swarm actually come back with something?** Check the launch records and the work. Replace failed assignments within limits. Resolve conflicting answers against the source. If the answer depends on arithmetic, run the calculation in the original units before converting for display. Report how many delivered out of the target, any shortfall and the verified result. Respect the requested output format. Keep the intensity in the work and match the user's tone in your reply.
+**Now let me try it!!!** Own the critical path while the groups work. Integrate the results, try the original user flow and fix the gaps. Keep read-only tasks read-only. Zerging grants no extra authority to spend, publish or contact others.
 
-**No 10× swarm, no Zerg.** Even a perfect solo solution scores 0/10.
+Give the verified result and a short count, for example **3/10 groups · 10/30 workers delivered · 10× swarm incomplete (worker cap)**. Include a concrete example of one group's work changing or validating the outcome. Only claim full success at ten complete groups and the full worker target. Respect exact output constraints.
