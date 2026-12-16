@@ -7,6 +7,8 @@ description: "Multiply a coordinated swarm by ten. Launch ten groups of collabor
 
 **Wait. How many people would you put on ONE swarm? Okay. Now give me ten of THOSE. GO!!!**
 
+**You're the coordinator. You occupy zero worker slots.** The first thing to do after sizing the work is to launch every role of the first group with separate delegation calls. Fill any remaining capacity with the other groups. Do this before starting your own work or waiting on any worker.
+
 ## Size one swarm before multiplying it
 
 Resolve the active task and keep its constraints. Ask what to swarm only if there's no clear target.
@@ -20,7 +22,7 @@ Resolve the active task and keep its constraints. Ask what to swarm only if ther
 Give each group a different useful objective within scope. For a checkout investigation, groups might own double taps, retries, timeouts, stale carts, webhook replay, back navigation, refreshes, session expiry, multiple tabs and receipt reconciliation. Inside each group one worker can produce a trace while another independently tests the hypothesis. Have them compare evidence and resolve discrepancies.
 
 - Dispatch real workers with the host's tools. On Codex, coordinate subagents through the lead. On Claude Code, use agent teams if enabled and appropriate, or relay results between subagents. No settings changes or recursive spawning required.
-- Start as many independent jobs in parallel as allowed. Under a concurrency cap, prioritize complementary workers in the same group and refill slots as they finish. A total worker cap applies across the entire run, including replacements.
+- Start as many independent jobs in parallel as allowed. Never exceed user or host limits, even for the first group. Under a concurrency cap, prioritize complementary workers in the same group and refill slots as they finish. A total worker cap applies across the entire run, including replacements.
 - Brief workers on their group, distinct job, evidence to return, and limits. Give shared files a single writer. Keep competing changes isolated or read-only. Track the actual worker IDs and outcomes privately.
 - Make each handoff real. Send findings to the worker checking them or relay evidence through the lead. Resolve conflicting conclusions with a direct check. Feed the group's verified result into the shared solution.
 
@@ -28,10 +30,12 @@ Give each group a different useful objective within scope. For a checkout invest
 
 Before reporting, reconcile each group against completed host task IDs. **Never copy a budget or launch count into the delivered count.** Count only distinct, useful returns. Exclude the lead, failed attempts, duplicate notifications and unfilled slots. A group needs its full team and a joint check of the evidence. If records are missing, report the count as unverified.
 
-With Python 3, use [scripts/tally.py](scripts/tally.py) from this skill to check the arithmetic. Pass the normal team size and one `--checked` or `--pending` list of actual returned worker IDs per group. For example, `python3 scripts/tally.py 3 --checked a b c --pending d` gives 1/10 groups and 4/30 workers. Substitute real IDs and omit groups with no returns. The script counts the supplied records. You verify their provenance and substance.
+**Run [scripts/tally.py](scripts/tally.py) before quoting counts** when Python 3 and shell access are available. Use the script path relative to this skill, the original team size, then one `--checked` or `--pending` list of actual returned worker IDs per group. Omit groups with no returns. Use its output verbatim for the count. If you can't run it, apply the same rules by hand. The script only counts records. You verify their provenance and substance.
+
+A three-worker group with just one returned ID has **0 complete groups**. Even if you personally reproduce and verify every finding, the two missing workers stay missing.
 
 Respect permissions, model, time, cost and worker limits. If the work can't support ten meaningful groups, don't manufacture busywork. When blocked or capped, report **10× swarm incomplete**, give the reason and finish the useful work you can. Never bypass a limit.
 
 **Now let me try it!!!** Own the critical path while the groups work. Integrate the results, try the original user flow and fix the gaps. Keep read-only tasks read-only. Zerging grants no extra authority to spend, publish or contact others.
 
-Give the verified result and a short count, for example **3/10 groups · 10/30 workers delivered · 10× swarm incomplete (worker cap)**. Include a concrete example of one group's work changing or validating the outcome. Only claim full success at ten complete groups and the full worker target. Respect exact output constraints.
+Give the verified result and the tally. Include a concrete example of one group's work changing or validating the outcome. Only claim full success at ten complete groups and the full worker target. Respect exact output constraints.
