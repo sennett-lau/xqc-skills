@@ -1,12 +1,12 @@
 {
   "name": "xqc-zerg-skill",
   "owner": { "name": "sennett-lau" },
-  "metadata": { "description": "An xQc-inspired 10× swarm for Claude Code." },
+  "metadata": { "description": "Unofficial xQc-inspired skills for Claude Code." },
   "plugins": [
     {
       "name": "xqc",
       "source": "./",
-      "description": "Unofficial xQc-inspired plugin. Say “zerg” or “zerging” to launch a 10× swarm of parallel agents."
+      "description": "Unofficial xQc-inspired skills. Zerg launches a 10× swarm. Hallucinate turns a loose brief into an original, tested idea."
     }
   ]
 }
