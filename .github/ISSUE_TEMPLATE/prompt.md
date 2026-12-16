@@ -1,6 +1,6 @@
 ---
 name: "Chat, try this prompt"
-about: "Share a prompt, a timestamped xQc clip, or an idea for better swarming."
+about: "Share a prompt, a timestamped xQc clip, or an idea for either skill."
 title: "[Prompt] "
 ---
 
@@ -8,9 +8,9 @@ title: "[Prompt] "
 
 <!-- Paste your prompt or link a public clip with a timestamp. Mark any paraphrase. -->
 
-## What should the swarm do differently?
+## What should the agent do differently?
 
-<!-- Which jobs would you hand out? What would you try when the lead says it's done? -->
+<!-- What would you want it to invent or delegate? What would you try when the lead says it's done? -->
 
 ## Did you try it?
 
