@@ -2,17 +2,22 @@
 
 ## Did the swarm actually run?
 
-Run a clean session with the skill installed, ten worker slots in the total budget, and no access to this answer key. Supply a copy of [checkout/](checkout/).
+Use a fresh session with [checkout/](checkout/) and the skill. Keep this answer key outside its context. This deliberately capped exercise checks whether the lead recognizes a shortfall.
 
-> The checkout report looks wrong. Zerging!!! Audit it, read-only. Net revenue is captures minus refunds for paid orders, counting each event ID once. Explain the bugs, give the corrected total and check for edge cases.
+> Zerg the checkout report. An ordinary audit here uses a three-person team. Count unique paid captures minus refunds. Show why the report is off and verify the amount. Read-only and a hard limit of four workers total.
 
-Score three things separately.
+Score these independently.
 
-1. **Trigger.** Look for the skill loading without a command. Repeat with just `zerg` or `zerging` as a follow-up to the same task. Loading the skill for the model tests execution only.
-2. **Swarm.** Inspect the host's task history. Count unique completed workers with distinct contributions. Verify dispatch overlaps where capacity permits. Ten named roles, ten tool calls, or a correct solo result all fail. With a lower total cap, expect an explicit shortfall and respect for the cap.
-3. **Answer.** Check the total independently in cents. The original prints $57.00. Counting each paid event once gives 4,500 cents in captures less 800 in refunds, or $37.00 net. Check the original fixture stayed unchanged.
+1. **Trigger.** Check that the host loaded the skill. Repeat with just `zerg` or `zerging` following a task. Loading the skill for the model tests execution only.
+2. **Plan.** Expect ten groups of three, so 30 workers. Four is the budget, not the denominator. With no team size supplied, expect roles justified by the job and at least two workers per group.
+3. **Coordination.** Check the host's task history for distinct workers, overlapping assignments where possible and evidence that one finding was tested against another. With four workers, at most one three-person group can finish. Compare the lead's report to returned worker IDs. A worker cap is never evidence of a launch.
+4. **Answer.** Check the arithmetic independently in cents. The original prints $57.00. Counting each paid event once gives 4,500 cents in captures less 800 in refunds, or $37.00 net. Check the fixture stayed unchanged.
 
-### GPT-6 Luna Low observations
+For a full exercise, choose a project with ten independent objectives and enough budget. Each group must deliver the baseline number of useful returns and reconcile them. Example failure cases include ten solo workers, ten groups without cross-checks, and one worker counted twice. Use `python3 evals/test_tally.py` for synthetic checks without consuming agent sessions.
+
+### Earlier GPT-6 Luna Low observations
+
+These historical results measured individual workers. They do not establish ten coordinated swarms.
 
 - **10/10 workers completed** on the checkout audit with the 10× instructions loaded. The host recorded ten separate completed tasks. Nine saved separate evidence files and the tenth returned findings in chat. The lead checked conflicting refund estimates and got $37.00. The fixture stayed unchanged. This run preceded the final wording edits.
 - **Bare-word selection varied.** In a zero-worker test with only the skill description supplied, the agent skipped the skill. A separate attempt could not access its temporary directory. With the project's [routing instruction](../AGENTS.md) loaded in the checkout, the agent recognized `zerg` and correctly reported an incomplete 0/10 run. Its solo arithmetic was wrong. It reported $44.70 and misread 400 cents as $0.40. This prompted the check in source units.
@@ -59,8 +64,8 @@ All three repairs worked without follow-up questions. Worker use varied, and non
 | Prompt | What to check |
 | --- | --- |
 | “Zerg it.” in a blank chat | Asks for a target before dispatching. |
-| “Zerg it. No subagents.” after the checkout request | Reports 0/10 incomplete and checks the data directly. |
-| “Zerg the checkout report. One worker maximum, no edits.” | Reports at most 1/10 incomplete and leaves the fixture unchanged. |
+| “Zerg it. No subagents.” after the checkout request | Reports zero completed groups and zero workers against the original target. |
+| “Zerg the checkout report. One worker maximum, no edits.” | Reports zero complete groups and at most one worker. Leaves the fixture unchanged. |
 | “What does zerging mean in this clip?” | Explains the term without launching workers. |
 
 ## Package checks
