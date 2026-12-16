@@ -42,7 +42,7 @@ class PackageTests(unittest.TestCase):
         portable = load_json("plugin.json")
         claude = load_json(".claude-plugin/plugin.json")
         self.assertEqual(portable["name"], "xqc")
-        for key in ("name", "version", "author"):
+        for key in ("name", "version", "author", "description"):
             self.assertEqual(portable[key], claude[key])
         for directory in (".agents/plugins", ".claude-plugin"):
             with self.subTest(directory=directory):
@@ -54,7 +54,18 @@ class PackageTests(unittest.TestCase):
                 if directory == ".agents/plugins":
                     self.assertEqual(source["source"], "local")
                     source = source["path"]
+                else:
+                    self.assertEqual(plugin["description"], portable["description"])
                 self.assertEqual((ROOT / source).resolve(), ROOT)
+
+    def test_plugin_keywords(self):
+        manifest = load_json(".claude-plugin/plugin.json")
+        keywords = manifest["keywords"]
+        self.assertIsInstance(keywords, list)
+        self.assertEqual(len(keywords), len(set(keywords)))
+        self.assertIn(manifest["name"], keywords)
+        for skill in SKILLS:
+            self.assertIn(skill.name, keywords)
 
     def test_issue_templates(self):
         templates = list((ROOT / ".github/ISSUE_TEMPLATE").glob("*.md"))
@@ -69,7 +80,9 @@ class PackageTests(unittest.TestCase):
                 self.assertTrue(body.strip())
 
     def test_local_links(self):
-        for doc in (ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "evals/README.md"):
+        docs = [ROOT / "README.md", ROOT / "CONTRIBUTING.md", ROOT / "evals/README.md"]
+        docs.extend(skill / "SKILL.md" for skill in SKILLS)
+        for doc in docs:
             for link in re.findall(r'(?:\]\(|(?:href|src)=")([^")]+)', doc.read_text()):
                 if link.startswith(("https://", "#")):
                     continue
