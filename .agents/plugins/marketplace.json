@@ -1,6 +1,6 @@
 {
-  "name": "xqc-zerg-skill",
-  "interface": { "displayName": "xQc Zerg Skill" },
+  "name": "xqc-skills",
+  "interface": { "displayName": "xQc Skills" },
   "plugins": [
     {
       "name": "xqc",

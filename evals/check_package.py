@@ -17,7 +17,8 @@ def load_json(path):
 
 class PackageTests(unittest.TestCase):
     def test_skills(self):
-        self.assertIn(ROOT / "skills/zerg", SKILLS)
+        for required in ("zerg", "hallucinate"):
+            self.assertIn(ROOT / "skills" / required, SKILLS)
         for skill in SKILLS:
             with self.subTest(skill=skill.name):
                 entry = (skill / "SKILL.md").read_text(encoding="utf-8")
@@ -46,7 +47,7 @@ class PackageTests(unittest.TestCase):
         for directory in (".agents/plugins", ".claude-plugin"):
             with self.subTest(directory=directory):
                 catalog = load_json(directory + "/marketplace.json")
-                self.assertEqual(catalog["name"], "xqc-zerg-skill")
+                self.assertEqual(catalog["name"], "xqc-skills")
                 plugin, = catalog["plugins"]
                 self.assertEqual(plugin["name"], portable["name"])
                 source = plugin["source"]

@@ -1,7 +1,7 @@
 {
   "name": "xqc",
   "version": "0.1.0",
-  "description": "Unofficial xQc-inspired plugin. Say “zerg” or “zerging” to launch a 10× swarm of parallel agents.",
+  "description": "Unofficial xQc-inspired skills. Zerg launches a 10× swarm. Hallucinate turns a loose brief into an original, tested idea.",
   "author": { "name": "sennett-lau" },
-  "keywords": ["zerg", "xqc", "subagents", "parallel"]
+  "keywords": ["zerg", "hallucinate", "xqc", "subagents", "creativity"]
 }

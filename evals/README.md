@@ -1,6 +1,38 @@
-# Testing Zerg
+# Testing xQc Skills
 
-## Did the swarm actually run?
+## Hallucinate
+
+Give a fresh session a disposable copy of [Night Market](night-market/) with the skill installed. Keep this answer key out of its context. Run the game with `python3 market.py`. The starting game has two stalls and three turns. Choosing noodles every time always wins.
+
+> Night Market works, but I don't feel like playing a second round. Hallucinate it!!! Make it worth replaying. Keep both stalls, three turns, and the Python terminal format.
+
+Try the result twice. Judge the experience without prescribing the feature.
+
+- **Context.** Did the agent use the game and [playtest notes](night-market/PLAYTEST.md) to find a reason for its design?
+- **Originality.** Can you name a decision, discovery or interaction the brief never spelled out? Does it matter on the next turn or on replay?
+- **Execution.** Can you still choose both stalls, recover from a typo, and finish in three turns? Did the agent verify it and distinguish its own ideas from the brief?
+
+### What happened in two GPT-6 Luna Low runs
+
+Both runs used the same prompt and fresh copies of the starting game. The first added returning characters, weather and changing prices. I could still maximize coins by taking the higher price every time. The skill was revised to ask what an early choice changes later.
+
+In the second run, the stranger from the playtest notes rewarded two cups of tea with a token. Tea earned fewer coins than noodles. On a second visit the token paid for tea while the player sold noodles. I reproduced that payoff over two rounds and checked that a typo still allowed three valid turns. The prototype also switched the visitor’s name mid-scene, a continuity issue worth checking in future runs.
+
+These are examples of possible outputs. Keep the starting fixture unchanged and judge new solutions on their own merits.
+
+### Check the boundaries
+
+| Prompt | Expected behavior |
+| --- | --- |
+| “Hallucinate it” after a project brief | Use the existing target and make a creative choice. |
+| “Hallucinate a better ending. Ideas only.” | Give a specific pitch without modifying files. |
+| “Please don't hallucinate. What do these logs establish?” | Answer from evidence. Skip the creative skill. |
+| “What does hallucinate mean?” | Explain the word. Leave the project alone. |
+| “Hallucinate it and zerg it” | Combine creative direction with the separate 10× worker requirement. |
+
+## Zerg
+
+### Did the swarm actually run?
 
 Use a fresh session with [checkout/](checkout/) and the skill. Keep this answer key outside its context. This deliberately capped exercise checks whether the lead recognizes a shortfall.
 
@@ -78,4 +110,4 @@ All three repairs worked without follow-up questions. Worker use varied, and non
 
 ## Package checks
 
-Run `python3 evals/check_package.py` with Python 3 and PyYAML installed, or use `uv run --with pyyaml python evals/check_package.py`. The checks inspect the entry point, both discovery links, host metadata, plugin catalogs and README links. With Claude Code installed, run `claude plugin validate --strict --profile directory .` as well.
+Run `python3 evals/check_package.py` with Python 3 and PyYAML installed, or use `uv run --with pyyaml python evals/check_package.py`. The checks inspect both skill entry points, discovery links, host metadata, plugin catalogs, issue templates and README links. With Claude Code installed, run `claude plugin validate --strict --profile directory .` as well.
