@@ -1,6 +1,30 @@
-# Testing Zerg
+# Testing xQc Skills
 
-## Did the swarm actually run?
+## Hallucinate
+
+Give a fresh session a disposable copy of [Night Market](night-market/) with the skill installed. Keep this answer key out of its context. Run the game with `python3 market.py`. The starting game has two stalls and three turns. Choosing noodles every time always wins.
+
+> Night Market works, but I don't feel like playing a second round. Hallucinate it!!! Make it worth replaying. Keep both stalls, three turns, and the Python terminal format.
+
+Try the result twice. Judge the experience without prescribing the feature.
+
+- **Context.** Did the agent use the game and [playtest notes](night-market/PLAYTEST.md) to find a reason for its design?
+- **Originality.** Can you name a decision, discovery or interaction the brief never spelled out? Does it matter on the next turn or on replay?
+- **Execution.** Can you still choose both stalls, recover from a typo, and finish in three turns? Did the agent verify it and distinguish its own ideas from the brief?
+
+### Check the boundaries
+
+| Prompt | Expected behavior |
+| --- | --- |
+| “Hallucinate it” after a project brief | Use the existing target and make a creative choice. |
+| “Hallucinate a better ending. Ideas only.” | Give a specific pitch without modifying files. |
+| “Please don't hallucinate. What do these logs establish?” | Answer from evidence. Skip the creative skill. |
+| “What does hallucinate mean?” | Explain the word. Leave the project alone. |
+| “Hallucinate it and zerg it” | Combine creative direction with the separate 10× worker requirement. |
+
+## Zerg
+
+### Did the swarm actually run?
 
 Run a clean session with the skill installed, ten worker slots in the total budget, and no access to this answer key. Supply a copy of [checkout/](checkout/).
 
@@ -65,4 +89,4 @@ All three repairs worked without follow-up questions. Worker use varied, and non
 
 ## Package checks
 
-Run `python3 evals/check_package.py` with Python 3 and PyYAML installed, or use `uv run --with pyyaml python evals/check_package.py`. The checks inspect the entry point, both discovery links, host metadata, plugin catalogs and README links. With Claude Code installed, run `claude plugin validate --strict --profile directory .` as well.
+Run `python3 evals/check_package.py` with Python 3 and PyYAML installed, or use `uv run --with pyyaml python evals/check_package.py`. The checks inspect both skill entry points, discovery links, host metadata, plugin catalogs, issue templates and README links. With Claude Code installed, run `claude plugin validate --strict --profile directory .` as well.

@@ -17,7 +17,8 @@ def load_json(path):
 
 class PackageTests(unittest.TestCase):
     def test_skills(self):
-        self.assertIn(ROOT / "skills/zerg", SKILLS)
+        for required in ("zerg", "hallucinate"):
+            self.assertIn(ROOT / "skills" / required, SKILLS)
         for skill in SKILLS:
             with self.subTest(skill=skill.name):
                 entry = (skill / "SKILL.md").read_text(encoding="utf-8")
